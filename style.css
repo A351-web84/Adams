@@ -1,0 +1,42 @@
+body{
+    background:#000000;
+}
+.card{
+    padding:90px;
+    border:6px;
+    border-radius: 5px solid grey;
+    background-color:#c6ff95;
+    margin:auto
+    justify-content:center;
+}
+img{
+    margin:auto;
+    border-radius:100%;
+    width:175px;
+    height:175px;
+}
+.name{
+    font-size:30px;
+    font-family:cursive;
+    margin-bottom:10px;
+    justify-content:center;
+    
+}
+.job{
+     font-size:22px;
+    font-family:cursive;
+    margin-top:10px;
+}
+.bio{
+    font-size:20px;
+    font-family:cursive;
+}
+.btn{
+    border-radius: 5px;
+    background: #6f5208;
+}
+.btn{
+    width:200px;
+    border-radius:30px;
+    height:80px;
+    background-color:#7fffffc8;
