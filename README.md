@@ -1,0 +1,2 @@
+# Adams
+Passionate about coding
